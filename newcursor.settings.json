@@ -1,0 +1,55 @@
+{
+  "window.menuBarVisibility": "compact",
+  "window.autoDetectColorScheme": true,
+  "cursor.composer.queueMessageDefaultBehavior": "steer",
+  "cursor.composer.queueManualSendBehavior2": "steer",
+  "remote.SSH.remotePlatform": {
+    "giplab": "linux"
+  },
+  "editor.wordWrap": "on",
+  "indentRainbow.colors": [
+    "rgba(255,255,64,0.3)",
+    "rgba(127,255,127,0.3)",
+    "rgba(255,127,255,0.3)",
+    "rgba(79,236,236,0.3)",
+  ],
+  "indentRainbow.errorColor": "rgba(128,32,32,0.6)",
+  "indentRainbow.tabmixColor": "rgba(128,32,96,0.6)",
+  "indentRainbow.ignoreErrorLanguages": [
+    "*"
+  ],
+  "indentRainbow.indicatorStyle": "light",
+  "indentRainbow.excludedLanguages": [
+    "plaintext"
+  ],
+  "terminal.integrated.tabs.enabled": false,
+  "window.restoreWindows": "none",
+  "workbench.startupEditor": "welcomePage",
+  "eslint.format.enable": true,
+  "git.autofetch": true,
+  "custom-ui-style.external.imports": [
+    "file:///C:/Users/mhghi/vscode-floating-panels.css",
+  ],
+  "terminal.integrated.fontFamily": "CaskaydiaMono Nerd Font",
+  "terminal.integrated.lineHeight": 1,
+  "terminal.integrated.fontSize": 14,
+  "workbench.preferredDarkColorTheme": "Tapetum Provenance",
+  "explorer.confirmDragAndDrop": false,
+  "workbench.tree.renderIndentGuides": "none",
+  "workbench.tree.indent": 12,
+  "workbench.iconTheme": "ayu",
+  "diffEditor.ignoreTrimWhitespace": false,
+  "[vue]": {
+    "editor.defaultFormatter": "dbaeumer.vscode-eslint",
+  },
+  "editor.formatOnSave": true,
+  "[javascript]": {
+    "editor.defaultFormatter": "dbaeumer.vscode-eslint",
+  },
+  "git.confirmSync": false,
+  "remote.autoForwardPortsSource": "hybrid",
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "remote.SSH.localServerDownload": "always",
+}
